@@ -1,0 +1,4 @@
+import type {RequestHandler} from 'express';import {authService} from '../services/auth.service.js';
+export const requireAdmin:RequestHandler=(req,res,next)=>{try{const header=req.header('authorization');if(!header?.startsWith('Bearer '))return res.status(401).json({error:'Authentication required'});const c=authService.verifyAccess(header.slice(7));req.admin={id:c.sub,email:c.email,role:c.role};next()}catch{return res.status(401).json({error:'Session expired'})}};
+export const csrf:RequestHandler=(req,res,next)=>{if(['GET','HEAD','OPTIONS'].includes(req.method))return next();const cookie=req.cookies?.admin_csrf,header=req.header('x-csrf-token');if(!cookie||cookie!==header)return res.status(403).json({error:'Invalid CSRF token'});next()};
+export const superAdmin:RequestHandler=(req,res,next)=>req.admin?.role==='SUPER_ADMIN'?next():res.status(403).json({error:'Insufficient permission'});

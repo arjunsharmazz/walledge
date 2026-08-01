@@ -1,0 +1,1 @@
+export const siteConfig={name:'Walledge',url:'https://walledge.in',whatsappNumber:'919999999999',phone:'+91 99999 99999',email:'hello@walledge.in',storage:{cart:'walledge_cart',wishlist:'walledge_wishlist',recentlyViewed:'walledge_recently_viewed',recentSearches:'walledge_recent_searches',gridPreference:'walledge_grid_preference'}} as const;

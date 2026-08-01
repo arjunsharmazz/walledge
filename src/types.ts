@@ -1,0 +1,6 @@
+export interface Product {id:string;slug:string;name:string;sku:string;category:string;subcategory:string;collection:string;room:string;shortDescription:string;description:string;price:number;originalPrice?:number;discount:number;stock:number;status:'active'|'draft';customizable:boolean;featured:boolean;bestseller:boolean;newArrival:boolean;badge:string;images:string[];video?:string;materials:string[];colors:string[];finishes:string[];sizes:string[];dimensions:string;weight:string;seatingCapacity?:number;orientation?:string[];warranty:string;careInstructions:string;deliveryInformation:string;tags:string[];rating:number;reviewCount:number}
+export interface Category {id:string;name:string;slug:string;description:string;image:string;banner:string;subcategories:string[]}
+export interface Collection {id:string;name:string;slug:string;description:string;coverImage:string;products:string[]}
+export interface CartItem {id:string;product:Product;quantity:number;selectedColor:string;selectedMaterial:string;selectedFinish:string;selectedSize:string;selectedOrientation?:string}
+export interface WishlistItem {product:Product;addedAt:string}
+export interface VariantSelection {color:string;material:string;finish:string;size:string;orientation?:string}

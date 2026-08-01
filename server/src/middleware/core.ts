@@ -1,0 +1,4 @@
+import type {ErrorRequestHandler,RequestHandler} from 'express';import {randomUUID} from 'node:crypto';import {ZodError} from 'zod';
+export const requestId:RequestHandler=(req,res,next)=>{req.requestId=req.header('x-request-id')||randomUUID();res.setHeader('x-request-id',req.requestId);next()};
+export const notFound:RequestHandler=(req,res)=>res.status(404).json({error:'Route not found',requestId:req.requestId});
+export const errorHandler:ErrorRequestHandler=(err,req,res,_next)=>{const status=err instanceof ZodError?400:err?.status||500;const body:{error:string;requestId:string;issues?:unknown;stack?:string}={error:status===500?'An unexpected error occurred':err.message,requestId:req.requestId};if(err instanceof ZodError)body.issues=err.flatten();if(process.env.NODE_ENV!=='production'&&status===500)body.stack=err.stack;console.error(JSON.stringify({requestId:req.requestId,status,message:err.message}));res.status(status).json(body)};

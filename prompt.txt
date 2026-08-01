@@ -1,0 +1,2811 @@
+# WALLEDGE LUXURY FURNITURE WEBSITE
+
+## PHASE-WISE CODEX DEVELOPMENT PROMPTS
+
+---
+
+# PHASE 1 — FOUNDATION, DESIGN SYSTEM, HOMEPAGE AND CORE UI
+
+You are a senior frontend architect, UI/UX designer and React developer.
+
+Build Phase 1 of a premium luxury furniture catalogue website named:
+
+WALLEDGE
+
+Tagline:
+
+Luxury Furniture. Timeless Living.
+
+The website is a premium furniture catalogue and enquiry website.
+
+Customers will not log in and will not make online payments.
+
+Customers will eventually be able to:
+
+* Browse products
+* Search products
+* Filter products
+* Add products to cart
+* Add products to wishlist
+* Click Buy Now
+* Send WhatsApp enquiries
+* Submit product enquiry forms
+
+Only an admin will have login access in later phases.
+
+For this phase, focus only on:
+
+* Project foundation
+* Design system
+* Shared layouts
+* Navigation
+* Homepage
+* Responsive UI
+* Animations
+* Mock data
+* Reusable frontend architecture
+
+Do not build backend, database, admin panel or authentication in this phase.
+
+## IMPORTANT EXISTING PROJECT RULE
+
+Before writing code:
+
+1. Inspect the entire existing project.
+2. Understand the current folder structure.
+3. Identify working files and components.
+4. Reuse existing code where practical.
+5. Do not delete working files unnecessarily.
+6. Do not rebuild the whole project if a usable structure already exists.
+7. Upgrade existing components instead of duplicating them.
+8. Fix TypeScript, routing and styling errors.
+9. Maintain clean, reusable and scalable architecture.
+
+## TECH STACK
+
+Use:
+
+* React
+* TypeScript
+* Vite
+* React Router DOM
+* CSS Modules
+* Framer Motion
+* Lucide React icons
+* Swiper.js
+* Context API or Zustand
+* React Helmet Async
+* Local mock data
+
+Do not use Tailwind CSS.
+
+Use Material UI only when genuinely helpful.
+
+## BRAND DIRECTION
+
+The design must feel:
+
+* Luxurious
+* Elegant
+* Modern
+* Editorial
+* Spacious
+* Sophisticated
+* Premium
+* Minimal but visually rich
+* International
+* Trustworthy
+
+The website should feel like a premium furniture brand, not a general marketplace.
+
+Avoid:
+
+* Bright colors
+* Excessive gradients
+* Cheap product cards
+* Flashy animations
+* Cartoon icons
+* Generic template appearance
+* Crowded layouts
+* Heavy borders
+* Random visual styles
+
+## COLOR SYSTEM
+
+Create CSS variables for:
+
+* Charcoal Black: #151515
+* Soft Black: #222222
+* Deep Graphite: #2C2A27
+* Warm Ivory: #F7F3EB
+* Soft Cream: #EDE5D8
+* Champagne Gold: #B79865
+* Muted Bronze: #8D7350
+* White: #FFFFFF
+* Warm Gray: #77736D
+* Border Gray: #D7D0C6
+* Success Green
+* Warning Amber
+* Error Red
+
+Use gold only for:
+
+* Thin separators
+* Small icons
+* Active states
+* Hover accents
+* Fine borders
+* Premium highlights
+
+Do not overuse gold.
+
+## TYPOGRAPHY
+
+Use:
+
+Headings:
+
+* Cormorant Garamond or Playfair Display
+
+Body:
+
+* Inter or Manrope
+
+Create a clear typography scale:
+
+* Display heading
+* H1
+* H2
+* H3
+* H4
+* Body large
+* Body
+* Caption
+* Label
+* Button text
+
+Use:
+
+* Large editorial headings
+* Elegant uppercase labels
+* Generous line height
+* Wide spacing
+* Strong hierarchy
+* Readable mobile typography
+
+## GLOBAL DESIGN TOKENS
+
+Create reusable variables for:
+
+* Colors
+* Typography
+* Spacing
+* Border radius
+* Shadows
+* Container width
+* Section spacing
+* Transition speed
+* Z-index
+* Header height
+
+Use:
+
+* Maximum content width around 1440px
+* Large desktop section spacing
+* Balanced tablet spacing
+* Compact but elegant mobile spacing
+* Soft radius between 8px and 16px
+* Minimal shadows
+* Fine borders
+
+## PROJECT STRUCTURE
+
+Create or improve:
+
+src/
+assets/
+images/
+icons/
+logos/
+components/
+common/
+layout/
+navigation/
+home/
+product/
+feedback/
+pages/
+data/
+hooks/
+context/
+services/
+types/
+utils/
+styles/
+routes/
+constants/
+config/
+
+Create reusable components:
+
+* AppLayout
+* AnnouncementBar
+* Header
+* DesktopNavigation
+* MegaMenu
+* MobileMenu
+* SearchButton
+* CartButton
+* WishlistButton
+* Logo
+* Footer
+* Container
+* Section
+* SectionHeading
+* Button
+* IconButton
+* Image
+* Badge
+* Breadcrumb
+* HeroSlider
+* CategoryCard
+* ProductCard
+* ProductCarousel
+* CollectionBanner
+* BrandStory
+* ShopTheLook
+* ProductHotspot
+* MaterialCard
+* ProjectCard
+* TestimonialSlider
+* NewsletterForm
+* WhatsAppFloatingButton
+* BackToTopButton
+* SkeletonCard
+* EmptyState
+* PageLoader
+
+## BRAND ASSETS
+
+Create placeholders for:
+
+* Main logo
+* Gold logo
+* Dark logo
+* Light logo
+* Monogram
+* Favicon
+
+Use:
+
+* Gold logo on dark background
+* Black logo on ivory background
+* Compact monogram on mobile
+
+Keep logo paths centralized.
+
+## ROUTES
+
+Create routes for:
+
+* /
+* /products
+* /category/:slug
+* /collection/:slug
+* /product/:slug
+* /bespoke
+* /projects
+* /projects/:slug
+* /about
+* /contact
+* /wishlist
+* /cart
+
+For Phase 1:
+
+* Homepage must be complete.
+* Other routes can initially have premium placeholder pages with proper headers and layout.
+* Do not leave blank pages.
+* Each placeholder must mention that the relevant experience will be completed in the next phase.
+
+## ANNOUNCEMENT BAR
+
+Create rotating announcements:
+
+* Complimentary Furniture Consultation
+* Pan-India Delivery Available
+* Bespoke Furniture Crafted for You
+* Visit Our Luxury Experience Studio
+
+Requirements:
+
+* Smooth fading or sliding
+* Pause on hover
+* Accessible controls
+* Responsive text
+* Dark background
+* Small premium typography
+
+## HEADER
+
+Create a premium three-level header.
+
+### Main structure
+
+Left:
+
+* Search icon
+* Mobile menu icon
+
+Center:
+
+* Walledge logo
+
+Right:
+
+* Wishlist icon
+* Cart icon
+* Contact button
+
+### Behavior
+
+* Transparent over hero
+* Solid background after scrolling
+* Sticky header
+* Smooth height transition
+* Subtle shadow
+* Dark and light states
+* Mobile responsive
+* Hide secondary navigation appropriately
+
+## MAIN NAVIGATION
+
+Include:
+
+* Home
+* New Arrivals
+* Sofas
+* Living
+* Dining
+* Bedroom
+* Décor
+* Lighting
+* Collections
+* Bespoke
+* Projects
+* About
+* Contact
+
+## MEGA MENU
+
+Build a premium full-width mega menu.
+
+Add category groups:
+
+Sofas:
+
+* Three-Seater Sofas
+* Sectional Sofas
+* L-Shaped Sofas
+* Modular Sofas
+* Recliners
+* Sofa Beds
+* Accent Sofas
+
+Living:
+
+* Lounge Chairs
+* Accent Chairs
+* Coffee Tables
+* Side Tables
+* Console Tables
+* TV Units
+* Sideboards
+* Benches
+* Pouffes
+
+Dining:
+
+* Dining Tables
+* Dining Chairs
+* Dining Benches
+* Bar Stools
+* Crockery Units
+* Sideboards
+
+Bedroom:
+
+* King Beds
+* Queen Beds
+* Storage Beds
+* Bedside Tables
+* Dressers
+* Bedroom Benches
+* Wardrobes
+
+Décor:
+
+* Mirrors
+* Wall Art
+* Sculptures
+* Vases
+* Trays
+* Cushions
+* Clocks
+
+Lighting:
+
+* Chandeliers
+* Floor Lamps
+* Table Lamps
+* Wall Lights
+* Pendant Lights
+
+Each mega menu should include:
+
+* Category heading
+* Subcategory links
+* Featured image
+* Featured collection
+* Short editorial copy
+* Explore Collection CTA
+
+## MOBILE MENU
+
+Create:
+
+* Full-screen or side drawer menu
+* Accordion categories
+* Search
+* Contact button
+* Wishlist
+* Cart
+* Social links
+* Smooth open and close animation
+* Body scroll lock
+* Escape key support
+* Focus trapping
+* Accessible labels
+
+## HOMEPAGE STRUCTURE
+
+Build homepage in this exact order.
+
+### SECTION 1 — HERO
+
+Create a full-screen cinematic hero slider.
+
+Slides:
+
+1. Furniture That Defines the Room
+2. Crafted for Modern Living
+3. Timeless Design, Thoughtfully Made
+
+Each slide must include:
+
+* Premium lifestyle image
+* Dark overlay
+* Large heading
+* Short description
+* Primary CTA
+* Secondary CTA
+* Slide indicator
+* Scroll indicator
+
+Buttons:
+
+* Explore Collections
+* Contact Our Designer
+
+Animation:
+
+* Slow image zoom
+* Elegant text reveal
+* Smooth slide transition
+* Reduced-motion support
+
+### SECTION 2 — DISCOVER BY SPACE
+
+Heading:
+
+Discover by Space
+
+Categories:
+
+* Living Room
+* Dining Room
+* Bedroom
+* Lounge
+* Home Office
+* Outdoor
+
+Use:
+
+* Asymmetrical editorial grid
+* Full-bleed images
+* Dark gradient overlay
+* Product count
+* Explore arrow
+* Image zoom on hover
+
+### SECTION 3 — NEW ARRIVALS
+
+Heading:
+
+New Arrivals
+
+Add a product carousel.
+
+Each card must display:
+
+* Main image
+* Hover image
+* Product name
+* Category
+* Current price
+* Original price
+* Discount badge
+* New badge
+* Wishlist icon
+* Add to Cart button
+* Buy Now button
+
+For Phase 1:
+
+* Buttons can update local mock state.
+* Add to Cart and Wishlist must visually work.
+* Full persistence comes in Phase 2.
+
+### SECTION 4 — BRAND STORY
+
+Heading:
+
+From Exceptional Craftsmanship to Your Home
+
+Include:
+
+* Editorial split layout
+* Large brand image
+* Premium brand description
+* Craftsmanship
+* Materials
+* Consultation
+* Custom furniture
+* Delivery
+
+Button:
+
+Discover Our Story
+
+### SECTION 5 — SIGNATURE COLLECTIONS
+
+Collections:
+
+* The Aurelia Collection
+* Modern Heritage
+* Sculpted Comfort
+* Marble and Metal
+* Quiet Luxury
+* Contemporary Classics
+
+Each collection includes:
+
+* Large lifestyle image
+* Name
+* Short description
+* CTA
+* Hover transition
+
+Use alternating editorial layouts.
+
+### SECTION 6 — FEATURED PRODUCTS
+
+Create category tabs:
+
+* New
+* Bestselling
+* Sofas
+* Tables
+* Chairs
+* Beds
+* Décor
+
+Display product grid.
+
+Requirements:
+
+* Smooth filter transition
+* Product card hover image
+* Wishlist
+* Add to Cart
+* Buy Now
+* Quick View placeholder
+
+### SECTION 7 — SHOP THE LOOK
+
+Create an interactive room scene.
+
+Looks:
+
+* Refined Living
+* Modern Dining
+* Serene Bedroom
+
+Requirements:
+
+* Full-width interior image
+* Product hotspots
+* Hotspot pulse
+* Product mini card
+* Name
+* Price
+* View Product
+* Buy Now
+
+Desktop:
+
+* Side product panel
+
+Mobile:
+
+* Bottom sheet
+
+### SECTION 8 — BESPOKE FURNITURE
+
+Dark luxury section.
+
+Heading:
+
+Designed Around You
+
+Steps:
+
+1. Share Your Requirement
+2. Speak with Our Designer
+3. Select Materials
+4. Approve Design
+5. Production
+6. Delivery
+
+Buttons:
+
+* Start Custom Enquiry
+* WhatsApp Our Designer
+
+### SECTION 9 — MATERIAL SHOWCASE
+
+Materials:
+
+* Italian Marble
+* Solid Wood
+* Premium Fabrics
+* Leather
+* Brushed Brass
+* Natural Stone
+
+Each card includes:
+
+* Macro image
+* Material name
+* Short description
+* Explore link
+
+### SECTION 10 — BESTSELLERS
+
+Create premium product carousel.
+
+Include:
+
+* Product image
+* Hover image
+* Color swatches
+* Wishlist
+* Add to Cart
+* Buy Now
+* Quick View
+
+### SECTION 11 — PROJECTS
+
+Projects:
+
+* Luxury Residence, Delhi
+* Contemporary Villa, Gurugram
+* Penthouse Living, Mumbai
+* Boutique Hotel, Jaipur
+
+Each project includes:
+
+* Large image
+* Name
+* Location
+* Project type
+* View Project button
+
+### SECTION 12 — TESTIMONIALS
+
+Create editorial testimonial carousel.
+
+Include:
+
+* Customer name
+* City
+* Review
+* Project type
+* Rating
+* Optional image
+
+Avoid generic boxed cards.
+
+### SECTION 13 — DESIGN CONSULTATION
+
+Services:
+
+* Furniture Selection
+* Space Planning
+* Custom Furniture
+* Residential Styling
+* Office Furniture
+* Hospitality Projects
+
+Buttons:
+
+* Book Consultation
+* WhatsApp Now
+* Submit Enquiry
+
+### SECTION 14 — VISIT OUR STUDIO
+
+Include:
+
+* Studio image
+* Address
+* Business hours
+* Call
+* WhatsApp
+* Get Directions
+* Book Appointment
+
+### SECTION 15 — NEWSLETTER
+
+Heading:
+
+The Walledge Edit
+
+Include:
+
+* Email input
+* Subscribe button
+* Validation
+* Success state
+* Privacy consent
+
+## FOOTER
+
+Create premium dark footer.
+
+Columns:
+
+Shop:
+
+* New Arrivals
+* Sofas
+* Living
+* Dining
+* Bedroom
+* Décor
+* Lighting
+
+Services:
+
+* Bespoke Furniture
+* Design Consultation
+* Projects
+* Delivery
+* Bulk Orders
+
+About:
+
+* Our Story
+* Craftsmanship
+* Materials
+* Careers
+* Contact
+
+Customer Care:
+
+* FAQs
+* Care Guide
+* Delivery Information
+* Warranty
+* Privacy Policy
+* Terms
+
+Also include:
+
+* Newsletter
+* Phone
+* Email
+* Address
+* Instagram
+* Facebook
+* Pinterest
+* YouTube
+* Copyright
+* Payment icons should not be shown because online payments are not available
+
+## MOCK DATA
+
+Create realistic mock data for:
+
+* 30 products
+* 8 categories
+* 6 collections
+* 4 projects
+* 5 testimonials
+* 3 hero slides
+* 6 materials
+
+Product examples:
+
+* Aurelia Modular Sofa
+* Verona Lounge Chair
+* Celeste Marble Dining Table
+* Elara King Bed
+* Armand Console
+* Serene Sideboard
+* Lucent Chandelier
+* Maison Coffee Table
+* Riviera Sectional Sofa
+* Solenne Accent Chair
+
+Do not use lorem ipsum.
+
+Write meaningful premium product descriptions.
+
+## IMAGE SYSTEM
+
+Use high-quality consistent placeholder images.
+
+Image style:
+
+* Warm neutral interiors
+* Luxury furniture
+* Marble
+* Solid wood
+* Architectural lighting
+* Modern luxury homes
+* Premium bedrooms
+* Editorial product photography
+
+Keep all image URLs centralized.
+
+## RESPONSIVE DESIGN
+
+Desktop:
+
+* Wide editorial layouts
+* Spacious grids
+* Full mega menu
+* Large images
+
+Tablet:
+
+* Two-column sections
+* Responsive carousel
+* Compact navigation
+
+Mobile:
+
+* Drawer navigation
+* Single-column sections
+* Swipeable cards
+* Bottom sheets
+* Sticky contact actions
+* No horizontal overflow
+* Minimum 44px tap areas
+
+## SEO FOUNDATION
+
+Add:
+
+* React Helmet Async
+* Dynamic titles
+* Meta descriptions
+* Open Graph defaults
+* Canonical URL helper
+* Semantic HTML
+* Heading hierarchy
+* Alt text
+* Basic organization schema
+
+## ACCESSIBILITY
+
+Ensure:
+
+* Keyboard navigation
+* Focus states
+* ARIA labels
+* Accessible menu
+* Accessible sliders
+* Escape key support
+* Focus trapping
+* Reduced-motion mode
+* Proper contrast
+
+## PERFORMANCE
+
+Implement:
+
+* Lazy loading
+* Route code splitting
+* Image optimization
+* Skeleton loaders
+* Responsive image sizes
+* Minimal layout shifts
+* Memoized components where useful
+
+## PHASE 1 COMPLETION CHECKLIST
+
+Before completing:
+
+1. Run the application.
+2. Fix all TypeScript errors.
+3. Fix all console warnings.
+4. Verify every route.
+5. Verify header and navigation.
+6. Verify mega menu.
+7. Verify mobile menu.
+8. Verify homepage sections.
+9. Verify responsive layouts.
+10. Verify animations.
+11. Verify local mock interactions.
+12. Ensure no lorem ipsum.
+13. Ensure no broken images.
+14. Ensure no horizontal overflow.
+15. Ensure website looks premium and consistent.
+16. Do not start Phase 2 automatically.
+
+At the end, provide:
+
+* Files created
+* Files modified
+* Components completed
+* Routes completed
+* Known limitations
+* Clear confirmation that Phase 1 is complete
+
+---
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# PHASE 2 — PRODUCT CATALOGUE, SEARCH, FILTERS, CART, WISHLIST AND BUY NOW UI
+
+Continue the existing Walledge project.
+
+Do not recreate the project.
+
+Do not replace the Phase 1 design system.
+
+Inspect all Phase 1 files and extend the existing architecture.
+
+For this phase, build:
+
+* Product catalogue
+* Product listing
+* Product detail
+* Search
+* Filters
+* Sorting
+* Quick View
+* Cart
+* Wishlist
+* Buy Now enquiry modal
+* Local storage persistence
+* Related products
+* Recently viewed
+
+Do not create backend or admin panel in this phase.
+
+## PRODUCT DATA MODEL
+
+Create TypeScript interfaces for:
+
+Product:
+
+* id
+* slug
+* name
+* sku
+* category
+* subcategory
+* collection
+* room
+* shortDescription
+* description
+* price
+* originalPrice
+* discount
+* stock
+* status
+* customizable
+* featured
+* bestseller
+* newArrival
+* images
+* video
+* materials
+* colors
+* finishes
+* sizes
+* dimensions
+* weight
+* seatingCapacity
+* orientation
+* warranty
+* careInstructions
+* deliveryInformation
+* tags
+* rating
+* reviewCount
+
+Category:
+
+* id
+* name
+* slug
+* description
+* image
+* banner
+* subcategories
+
+Collection:
+
+* id
+* name
+* slug
+* description
+* coverImage
+* products
+
+CartItem:
+
+* id
+* product
+* quantity
+* selectedColor
+* selectedMaterial
+* selectedFinish
+* selectedSize
+* selectedOrientation
+
+WishlistItem:
+
+* product
+* addedAt
+
+## PRODUCT LISTING ROUTES
+
+Complete:
+
+* /products
+* /category/:slug
+* /collection/:slug
+
+Each page must include:
+
+* Banner
+* Breadcrumb
+* Page title
+* Description
+* Product count
+* Filters
+* Sorting
+* Grid controls
+* Product grid
+* Load More or pagination
+* Recently viewed
+
+## FILTERS
+
+Add working filters:
+
+* Category
+* Subcategory
+* Product type
+* Price range
+* Material
+* Color
+* Style
+* Room
+* Availability
+* Discount
+* Customizable
+* Seating capacity
+
+Filters must:
+
+* Combine correctly
+* Update URL search parameters
+* Persist on refresh
+* Be clearable individually
+* Include Clear All
+* Show active filter chips
+
+Desktop:
+
+* Sidebar filters
+
+Mobile:
+
+* Full-screen filter drawer or bottom sheet
+
+## SORTING
+
+Add:
+
+* Featured
+* Newest
+* Price Low to High
+* Price High to Low
+* Bestselling
+* Highest Discount
+* Name A to Z
+
+## PRODUCT GRID
+
+Allow:
+
+* 2, 3 or 4 columns on desktop
+* 2 columns on tablet
+* 1 or 2 columns on mobile
+
+Store grid preference locally.
+
+## PRODUCT CARD
+
+Every card must include:
+
+* Main image
+* Hover image
+* Product title
+* Category
+* Current price
+* Original price
+* Discount
+* New badge
+* Bestselling badge
+* Customizable badge
+* Wishlist
+* Add to Cart
+* Buy Now
+* Quick View
+
+Handle:
+
+* Out-of-stock state
+* Missing discount
+* Missing hover image
+* Long product names
+* Mobile interactions
+
+## PRODUCT DETAIL PAGE
+
+Complete:
+
+/product/:slug
+
+Include:
+
+### Gallery
+
+* Main image
+* Thumbnail list
+* Full-screen viewer
+* Zoom
+* Mobile swipe
+* Video placeholder
+* 360-degree placeholder
+
+### Product information
+
+* Name
+* Category
+* SKU
+* Price
+* Original price
+* Discount
+* Availability
+* Customizable label
+* Delivery estimate
+* Description
+
+### Variant selectors
+
+* Color
+* Material
+* Finish
+* Size
+* Orientation
+* Seating capacity
+
+Disable invalid combinations.
+
+### Product actions
+
+* Add to Cart
+* Add to Wishlist
+* Buy Now
+* WhatsApp Enquiry
+* Submit Enquiry
+
+### Information tabs
+
+* Product Details
+* Dimensions
+* Materials
+* Care Instructions
+* Delivery Information
+* Warranty
+* Customization
+
+### Additional sections
+
+* Related products
+* Similar products
+* Complete the look
+* Recently viewed
+
+Add sticky product action bar on mobile.
+
+## QUICK VIEW
+
+Create premium modal.
+
+Include:
+
+* Image carousel
+* Product name
+* Price
+* Variants
+* Quantity
+* Add to Cart
+* Wishlist
+* Buy Now
+* View Full Details
+
+Use focus trapping and escape key support.
+
+## CART
+
+Cart must work without login.
+
+Persist cart in local storage.
+
+Create:
+
+* Cart drawer
+* Cart page
+* Cart context/store
+* Cart utility functions
+
+Cart item features:
+
+* Product image
+* Product name
+* Selected options
+* Quantity
+* Increase quantity
+* Decrease quantity
+* Remove item
+* Price
+* Line total
+
+Cart summary:
+
+* Total products
+* Estimated total
+* No tax or payment section
+* No checkout button
+
+Buttons:
+
+* Continue Shopping
+* Enquire for Cart
+* Send Cart on WhatsApp
+
+## CART WHATSAPP MESSAGE
+
+Generate formatted message:
+
+Hello Walledge,
+
+I am interested in the following furniture:
+
+1. Product:
+   SKU:
+   Quantity:
+   Selected Color:
+   Selected Material:
+   Selected Finish:
+   Selected Size:
+   Price:
+
+Estimated Total:
+
+Please share availability, customization and delivery details.
+
+The WhatsApp number must come from centralized configuration.
+
+## WISHLIST
+
+Wishlist must work without login.
+
+Persist in local storage.
+
+Create:
+
+* Wishlist page
+* Wishlist store/context
+* Add
+* Remove
+* Move to Cart
+* Buy Now
+* Clear Wishlist
+* Send Wishlist Enquiry
+
+Add premium empty state.
+
+## BUY NOW MODAL
+
+When user clicks Buy Now:
+
+Do not open checkout.
+
+Open a premium modal with:
+
+* Product summary
+* Selected variants
+* Quantity
+* Two action options
+
+Option 1:
+
+Enquire on WhatsApp
+
+Option 2:
+
+Submit Contact Form
+
+WhatsApp message:
+
+Hello Walledge,
+
+I am interested in this product:
+
+Product:
+SKU:
+Price:
+Selected Color:
+Selected Material:
+Selected Finish:
+Selected Size:
+Quantity:
+Product Link:
+
+Please share availability, customization and delivery details.
+
+## SEARCH
+
+Create full-screen search overlay.
+
+Search by:
+
+* Product name
+* Category
+* Collection
+* Material
+* SKU
+* Tags
+
+Include:
+
+* Debounced search
+* Recent searches
+* Popular searches
+* Suggested products
+* Empty state
+* View all results
+* Keyboard navigation
+
+## RECENTLY VIEWED
+
+Store recently viewed product IDs in local storage.
+
+Requirements:
+
+* Maximum 12 items
+* No duplicates
+* Most recent first
+* Remove missing products safely
+
+## URL STATE
+
+Use URL search parameters for:
+
+* Search query
+* Category
+* Filters
+* Sort
+* Page
+* Grid layout
+
+## ERROR HANDLING
+
+Handle:
+
+* Invalid product slug
+* Empty category
+* No search results
+* Missing images
+* Corrupted local storage
+* Out-of-stock products
+* Invalid variant selection
+
+## PHASE 2 COMPLETION CHECKLIST
+
+Before completing:
+
+1. Test all product routes.
+2. Test category pages.
+3. Test collection pages.
+4. Test filters.
+5. Test sorting.
+6. Test URL synchronization.
+7. Test product variants.
+8. Test cart persistence.
+9. Test wishlist persistence.
+10. Test Buy Now modal.
+11. Test WhatsApp message generation.
+12. Test search.
+13. Test quick view.
+14. Test recently viewed.
+15. Test mobile layout.
+16. Fix TypeScript errors.
+17. Fix console warnings.
+18. Ensure no checkout or payment exists.
+19. Do not start Phase 3 automatically.
+
+At the end, provide:
+
+* Completed features
+* Files created
+* Files modified
+* Local storage keys used
+* Remaining limitations
+* Confirmation that Phase 2 is complete
+
+---
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# PHASE 3 — BACKEND, DATABASE, ENQUIRIES, CONTACT FORMS AND WHATSAPP INTEGRATION
+
+Continue the existing Walledge project.
+
+Do not recreate frontend pages.
+
+Preserve all Phase 1 and Phase 2 functionality.
+
+For this phase, build:
+
+* Node.js backend
+* Express API
+* PostgreSQL database
+* Prisma ORM
+* Enquiry storage
+* Contact form
+* Product enquiry
+* Cart enquiry
+* Wishlist enquiry
+* Bespoke enquiry
+* Consultation enquiry
+* Newsletter
+* File upload
+* Email notification foundation
+* Secure API validation
+
+## BACKEND STRUCTURE
+
+Create:
+
+server/
+src/
+config/
+controllers/
+routes/
+services/
+middleware/
+validators/
+utils/
+types/
+modules/
+prisma/
+uploads/
+tests/
+
+Use modular architecture.
+
+## TECH STACK
+
+Use:
+
+* Node.js
+* Express
+* TypeScript
+* PostgreSQL
+* Prisma ORM
+* Zod
+* Helmet
+* CORS
+* Express Rate Limit
+* Multer
+* Nodemailer or Brevo-ready service
+* Cloudinary or MinIO abstraction
+* Morgan or structured logger
+
+## DATABASE MODELS
+
+Create Prisma models for:
+
+Enquiry:
+
+* id
+* referenceId
+* enquiryType
+* customerName
+* phone
+* whatsapp
+* email
+* city
+* productId
+* productName
+* productSku
+* selectedOptions
+* quantity
+* budget
+* message
+* source
+* status
+* adminNotes
+* createdAt
+* updatedAt
+
+ContactEnquiry:
+
+* id
+* referenceId
+* name
+* phone
+* email
+* city
+* enquiryType
+* productCategory
+* budget
+* message
+* attachmentUrl
+* status
+* createdAt
+* updatedAt
+
+BespokeEnquiry:
+
+* id
+* referenceId
+* name
+* phone
+* email
+* city
+* furnitureType
+* dimensions
+* material
+* color
+* budget
+* requiredDate
+* message
+* referenceImages
+* status
+* createdAt
+* updatedAt
+
+Consultation:
+
+* id
+* referenceId
+* name
+* phone
+* email
+* city
+* propertyType
+* roomType
+* projectStage
+* budget
+* appointmentDate
+* appointmentTime
+* consultationMode
+* message
+* status
+* createdAt
+* updatedAt
+
+NewsletterSubscriber:
+
+* id
+* email
+* isActive
+* source
+* subscribedAt
+* unsubscribedAt
+
+WhatsAppClick:
+
+* id
+* source
+* productId
+* productName
+* pageUrl
+* createdAt
+
+## ENQUIRY STATUS
+
+Use:
+
+* NEW
+* CONTACTED
+* INTERESTED
+* QUOTATION_SENT
+* FOLLOW_UP
+* CONVERTED
+* CLOSED
+* NOT_INTERESTED
+
+## PUBLIC API ROUTES
+
+Create:
+
+POST /api/enquiries/product
+POST /api/enquiries/cart
+POST /api/enquiries/wishlist
+POST /api/enquiries/contact
+POST /api/enquiries/bespoke
+POST /api/enquiries/consultation
+POST /api/newsletter
+POST /api/analytics/whatsapp-click
+POST /api/uploads/reference-image
+
+Add:
+
+GET /api/health
+
+## PRODUCT ENQUIRY FORM
+
+Fields:
+
+* Full Name
+* Phone Number
+* WhatsApp Number
+* Email
+* City
+* Product Name
+* Product SKU
+* Selected Options
+* Quantity
+* Approximate Budget
+* Message
+* Preferred Contact Method
+
+Requirements:
+
+* Auto-fill product data
+* Client-side validation
+* Server-side validation
+* Save to database
+* Generate reference ID
+* Show success confirmation
+* Reset form safely
+* Prevent duplicate submissions
+* Handle network errors
+
+## CONTACT PAGE
+
+Complete contact page.
+
+Include:
+
+* Name
+* Phone
+* Email
+* City
+* Enquiry type
+* Product category
+* Budget
+* Message
+* Upload reference image
+
+Enquiry types:
+
+* Product Enquiry
+* Custom Furniture
+* Design Consultation
+* Bulk Order
+* Office Furniture
+* Hospitality Project
+* General Enquiry
+
+## BESPOKE PAGE
+
+Complete:
+
+/bespoke
+
+Include:
+
+* Editorial introduction
+* Process
+* Materials
+* Previous projects
+* Inspiration gallery
+* Form
+* FAQs
+
+Form:
+
+* Name
+* Phone
+* Email
+* City
+* Furniture type
+* Dimensions
+* Material
+* Color
+* Budget
+* Required delivery date
+* Message
+* Upload up to 5 reference images
+
+## CONSULTATION FORM
+
+Fields:
+
+* Name
+* Phone
+* Email
+* City
+* Property type
+* Room type
+* Project stage
+* Budget
+* Date
+* Time
+* Online or showroom
+* Message
+
+## CART ENQUIRY
+
+When submitting cart enquiry:
+
+* Include all cart items
+* Include variants
+* Include quantity
+* Include prices
+* Include estimated total
+* Save complete structured JSON
+* Generate reference ID
+* Return success response
+
+## WISHLIST ENQUIRY
+
+Allow enquiry from wishlist.
+
+Save:
+
+* Product IDs
+* Product names
+* Product prices
+* Customer details
+* Message
+
+## WHATSAPP TRACKING
+
+Before opening WhatsApp:
+
+* Call analytics endpoint
+* Save source
+* Save product ID
+* Save product name
+* Save current URL
+* Do not block WhatsApp if analytics fails
+
+## EMAIL NOTIFICATION SERVICE
+
+Create abstraction for:
+
+* Admin enquiry notification
+* Customer enquiry confirmation
+* Newsletter confirmation
+
+Use environment variables.
+
+Do not hardcode credentials.
+
+If email provider is not configured:
+
+* Log safely in development
+* Do not crash application
+
+## FILE UPLOADS
+
+Support:
+
+* JPG
+* JPEG
+* PNG
+* WEBP
+* PDF
+
+Limits:
+
+* Maximum 5 files
+* Maximum 5 MB each
+
+Validate:
+
+* MIME type
+* Extension
+* Size
+* Number of files
+
+Store via:
+
+* Cloudinary
+  or
+* MinIO
+
+Use service abstraction.
+
+## SECURITY
+
+Implement:
+
+* Helmet
+* CORS
+* Rate limiting
+* Zod validation
+* Input sanitization
+* File upload validation
+* Error middleware
+* Request ID
+* No stack traces in production
+* Environment variables
+* Prisma protection
+* Logging
+
+## FRONTEND API SERVICE
+
+Create centralized services:
+
+* enquiryService
+* contactService
+* bespokeService
+* consultationService
+* newsletterService
+* uploadService
+* whatsappAnalyticsService
+
+Use Axios instance.
+
+Handle:
+
+* Base URL
+* Timeouts
+* Errors
+* Loading state
+* Retry only where safe
+
+## FORM UX
+
+Every form must include:
+
+* Inline errors
+* Disabled submit state
+* Loading button
+* Success state
+* Error state
+* Reference ID display
+* Accessible labels
+* Mobile keyboard-friendly inputs
+
+## ENVIRONMENT VARIABLES
+
+Create .env.example:
+
+DATABASE_URL=
+PORT=
+FRONTEND_URL=
+BACKEND_URL=
+WHATSAPP_NUMBER=
+EMAIL_PROVIDER=
+EMAIL_HOST=
+EMAIL_PORT=
+EMAIL_USER=
+EMAIL_PASSWORD=
+EMAIL_FROM=
+ADMIN_NOTIFICATION_EMAIL=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+MINIO_ENDPOINT=
+MINIO_ACCESS_KEY=
+MINIO_SECRET_KEY=
+NODE_ENV=
+
+## DATABASE SETUP
+
+Create:
+
+* Prisma schema
+* Initial migration
+* Seed script if useful
+* Database indexes
+* Enum values
+* Unique reference IDs
+
+## PHASE 3 COMPLETION CHECKLIST
+
+1. Run backend.
+2. Run frontend.
+3. Run Prisma migration.
+4. Test health endpoint.
+5. Test product enquiry.
+6. Test cart enquiry.
+7. Test wishlist enquiry.
+8. Test contact enquiry.
+9. Test bespoke enquiry.
+10. Test consultation enquiry.
+11. Test newsletter.
+12. Test uploads.
+13. Test validation.
+14. Test error handling.
+15. Test mobile forms.
+16. Test reference IDs.
+17. Test WhatsApp analytics.
+18. Fix TypeScript errors.
+19. Fix API errors.
+20. Do not start Phase 4 automatically.
+
+At the end, provide:
+
+* API endpoints created
+* Database models
+* Migration details
+* Environment variables
+* Testing summary
+* Remaining limitations
+* Confirmation that Phase 3 is complete
+
+---
+
+# PHASE 4 — ADMIN LOGIN, DASHBOARD, PRODUCT MANAGEMENT AND ENQUIRY MANAGEMENT
+
+Continue the existing Walledge project.
+
+Do not rebuild public frontend.
+
+Preserve all previous functionality.
+
+For this phase, build:
+
+* Admin authentication
+* Protected admin routes
+* Admin dashboard
+* Product management
+* Category management
+* Collection management
+* Enquiry management
+* Project management
+* Homepage management
+* Media management
+* Settings
+
+Only admin can log in.
+
+Do not create customer authentication.
+
+## ADMIN AUTHENTICATION
+
+Create routes:
+
+* /admin/login
+* /admin/forgot-password
+* /admin/reset-password
+* /admin/dashboard
+
+Use:
+
+* JWT access token
+* Refresh token
+* HTTP-only cookies
+* Password hashing
+* Refresh token rotation
+* Protected routes
+* Logout
+* Session validation
+
+## ADMIN MODEL
+
+Create:
+
+Admin:
+
+* id
+* name
+* email
+* passwordHash
+* role
+* isActive
+* lastLoginAt
+* createdAt
+* updatedAt
+
+RefreshToken:
+
+* id
+* adminId
+* tokenHash
+* expiresAt
+* revokedAt
+* createdAt
+
+AdminActivity:
+
+* id
+* adminId
+* action
+* entityType
+* entityId
+* metadata
+* ipAddress
+* userAgent
+* createdAt
+
+## ADMIN ROUTES
+
+Create APIs:
+
+POST /api/admin/auth/login
+POST /api/admin/auth/logout
+POST /api/admin/auth/refresh
+POST /api/admin/auth/forgot-password
+POST /api/admin/auth/reset-password
+GET /api/admin/auth/me
+
+GET /api/admin/dashboard
+
+CRUD /api/admin/products
+CRUD /api/admin/categories
+CRUD /api/admin/collections
+CRUD /api/admin/projects
+CRUD /api/admin/banners
+CRUD /api/admin/testimonials
+
+GET /api/admin/enquiries
+GET /api/admin/enquiries/:id
+PATCH /api/admin/enquiries/:id
+DELETE /api/admin/enquiries/:id
+
+POST /api/admin/media
+GET /api/admin/media
+DELETE /api/admin/media/:id
+
+GET /api/admin/settings
+PATCH /api/admin/settings
+
+## ADMIN UI STYLE
+
+Admin panel should be:
+
+* Clean
+* Professional
+* Light themed
+* Premium
+* Easy to scan
+* Responsive
+* Data-focused
+
+Use:
+
+* Light background
+* White cards
+* Charcoal text
+* Champagne gold highlights
+* Clean tables
+* Minimal shadows
+* Clear statuses
+
+## ADMIN LAYOUT
+
+Sidebar:
+
+* Dashboard
+* Products
+* Categories
+* Collections
+* Enquiries
+* Custom Enquiries
+* Contact Enquiries
+* Projects
+* Homepage
+* Testimonials
+* Media
+* Settings
+* Admin Profile
+* Logout
+
+Top bar:
+
+* Page title
+* Search
+* Notifications
+* Admin profile
+* Mobile menu
+
+## DASHBOARD
+
+Show:
+
+* Total Products
+* Active Products
+* Out of Stock
+* Total Enquiries
+* New Enquiries
+* Converted Enquiries
+* WhatsApp Clicks
+* Cart Adds
+* Wishlist Adds
+* Most Viewed Products
+* Most Enquired Products
+
+Charts:
+
+* Enquiries by month
+* Enquiries by category
+* Enquiry source
+* Status distribution
+* Popular products
+
+Recent activity:
+
+* Latest enquiries
+* Recently updated products
+* Admin activity log
+
+## PRODUCT MANAGEMENT
+
+Admin can:
+
+* Add
+* Edit
+* View
+* Delete
+* Activate
+* Deactivate
+* Duplicate
+* Bulk activate
+* Bulk deactivate
+* Bulk delete
+* Export
+
+Product form fields:
+
+* Name
+* Slug
+* SKU
+* Category
+* Subcategory
+* Collection
+* Short description
+* Full description
+* Price
+* Original price
+* Discount
+* Stock
+* Status
+* Images
+* Video
+* Materials
+* Colors
+* Finishes
+* Sizes
+* Dimensions
+* Seating capacity
+* Orientation
+* Warranty
+* Care instructions
+* Delivery information
+* Tags
+* Featured
+* Bestseller
+* New arrival
+* Customizable
+* SEO title
+* SEO description
+
+## IMAGE MANAGEMENT
+
+Allow:
+
+* Multiple upload
+* Drag and drop
+* Reorder
+* Cover image
+* Alt text
+* Delete
+* Replace
+* Preview
+* Compression
+* File validation
+
+## CATEGORY MANAGEMENT
+
+Admin can:
+
+* Add category
+* Edit category
+* Delete category
+* Add subcategory
+* Upload image
+* Upload banner
+* Set order
+* Activate
+* Deactivate
+* Add SEO data
+
+## COLLECTION MANAGEMENT
+
+Admin can:
+
+* Add collection
+* Edit
+* Delete
+* Add cover image
+* Assign products
+* Set featured
+* Add description
+* Add SEO data
+
+## ENQUIRY MANAGEMENT
+
+Support:
+
+* Product enquiries
+* Cart enquiries
+* Wishlist enquiries
+* Contact enquiries
+* Bespoke enquiries
+* Consultation enquiries
+
+Table columns:
+
+* Reference ID
+* Customer
+* Phone
+* City
+* Type
+* Source
+* Product
+* Status
+* Date
+* Actions
+
+Filters:
+
+* Type
+* Status
+* Date
+* City
+* Source
+* Product
+* Search
+
+Enquiry detail drawer/page:
+
+* Full customer details
+* Product details
+* Selected options
+* Message
+* Attachments
+* Timeline
+* Admin notes
+* Status history
+
+Admin actions:
+
+* Update status
+* Add note
+* Call
+* Open WhatsApp
+* Send email
+* Copy phone
+* Export
+* Delete
+
+## PROJECT MANAGEMENT
+
+Admin can:
+
+* Add project
+* Edit project
+* Delete project
+* Upload cover
+* Upload gallery
+* Add location
+* Add category
+* Add completion year
+* Add description
+* Mark featured
+
+## HOMEPAGE MANAGEMENT
+
+Admin can manage:
+
+* Announcement bar
+* Hero slides
+* Featured categories
+* Featured products
+* Signature collections
+* Materials
+* Projects
+* Testimonials
+* Studio details
+* Newsletter text
+* Section visibility
+* Section order
+
+## TESTIMONIAL MANAGEMENT
+
+Admin can:
+
+* Add
+* Edit
+* Delete
+* Approve
+* Activate
+* Deactivate
+* Add rating
+* Add customer image
+* Add project image
+
+## MEDIA LIBRARY
+
+Admin can:
+
+* Upload
+* Search
+* Filter
+* Delete
+* Copy URL
+* View usage
+* Replace file
+* View metadata
+
+## SETTINGS
+
+Manage:
+
+* Brand name
+* Tagline
+* Logo
+* Favicon
+* Phone
+* WhatsApp number
+* Email
+* Address
+* Social links
+* Business hours
+* SEO defaults
+* Enquiry notification email
+* Maintenance mode
+
+## ADMIN SECURITY
+
+Implement:
+
+* Rate limiting
+* Secure cookies
+* CSRF protection where appropriate
+* Refresh token rotation
+* Login attempt limits
+* Password rules
+* Audit logs
+* Role middleware
+* Session invalidation
+* Logout all sessions
+* Secure password reset
+
+## RESPONSIVE ADMIN
+
+Desktop:
+
+* Full sidebar
+* Tables
+* Multi-column forms
+
+Tablet:
+
+* Collapsible sidebar
+* Responsive cards
+
+Mobile:
+
+* Drawer menu
+* Stacked cards
+* Mobile-friendly tables
+* Bottom sheets
+* Sticky form actions
+
+## PHASE 4 COMPLETION CHECKLIST
+
+1. Test login.
+2. Test logout.
+3. Test refresh token.
+4. Test protected routes.
+5. Test product CRUD.
+6. Test category CRUD.
+7. Test collection CRUD.
+8. Test enquiry filters.
+9. Test enquiry status update.
+10. Test notes.
+11. Test projects.
+12. Test banners.
+13. Test testimonials.
+14. Test media upload.
+15. Test settings.
+16. Test admin mobile layout.
+17. Test unauthorized access.
+18. Fix TypeScript errors.
+19. Fix console warnings.
+20. Do not start Phase 5 automatically.
+
+At the end, provide:
+
+* Admin credentials setup method
+* Routes completed
+* APIs completed
+* Features completed
+* Security implemented
+* Testing summary
+* Remaining limitations
+* Confirmation that Phase 4 is complete
+
+---
+
+# PHASE 5 — SEO, PERFORMANCE, TESTING, SECURITY, POLISH AND DEPLOYMENT READINESS
+
+Continue the completed Walledge project.
+
+Do not add unrelated features.
+
+Focus on:
+
+* Final polish
+* SEO
+* Performance
+* Accessibility
+* Security
+* Testing
+* Error handling
+* Production readiness
+* Deployment preparation
+
+## FULL PROJECT AUDIT
+
+Inspect:
+
+* Frontend
+* Backend
+* Database
+* API
+* Admin panel
+* Forms
+* Cart
+* Wishlist
+* WhatsApp integration
+* Images
+* Routing
+* SEO
+* Responsive behavior
+
+Fix:
+
+* Dead code
+* Duplicate components
+* Broken imports
+* Unused styles
+* Console warnings
+* TypeScript errors
+* Inconsistent naming
+* Broken links
+* Missing states
+
+## SEO
+
+Implement:
+
+* Dynamic page titles
+* Dynamic descriptions
+* Canonical URLs
+* Open Graph
+* Twitter cards
+* Product schema
+* Breadcrumb schema
+* Organization schema
+* Local Business schema
+* Article schema where needed
+* Sitemap
+* Robots.txt
+* Semantic headings
+* Image alt text
+* Clean URLs
+* 404 page
+* Redirect handling
+
+## PERFORMANCE
+
+Improve:
+
+* Image compression
+* WebP or AVIF
+* Responsive images
+* Lazy loading
+* Preloading hero assets
+* Route code splitting
+* Component lazy loading
+* Bundle optimization
+* Font loading
+* API caching
+* Database indexes
+* Pagination
+* Debounced search
+* Skeleton loaders
+* Layout shift reduction
+
+Target:
+
+* Performance 90+
+* Accessibility 90+
+* SEO 90+
+* Best Practices 90+
+
+## ACCESSIBILITY
+
+Audit and fix:
+
+* Keyboard navigation
+* Focus order
+* Focus states
+* Form labels
+* Error announcements
+* ARIA attributes
+* Modal focus trapping
+* Menu accessibility
+* Color contrast
+* Button labels
+* Image alt text
+* Reduced motion
+* Screen reader structure
+
+## SECURITY REVIEW
+
+Check:
+
+* Admin authentication
+* Password hashing
+* Refresh tokens
+* Cookies
+* CORS
+* Rate limits
+* File uploads
+* Input validation
+* Error exposure
+* Environment variables
+* SQL injection protection
+* XSS protection
+* CSRF protection
+* Logging
+* Sensitive data
+* Reset tokens
+
+## ERROR PAGES
+
+Create:
+
+* 404
+* 500
+* Offline state
+* API unavailable state
+* Product not found
+* Empty category
+* Search empty state
+* Cart empty
+* Wishlist empty
+* Admin unauthorized
+
+## TESTING
+
+Add:
+
+Frontend:
+
+* Component tests
+* Utility tests
+* Cart tests
+* Wishlist tests
+* Search tests
+* Form tests
+
+Backend:
+
+* API tests
+* Validation tests
+* Authentication tests
+* Enquiry tests
+* Product tests
+
+End-to-end flows:
+
+1. Browse product
+2. Add to wishlist
+3. Add to cart
+4. Buy Now
+5. Send WhatsApp enquiry
+6. Submit product enquiry
+7. Submit bespoke enquiry
+8. Admin login
+9. Add product
+10. Update enquiry status
+
+## ANALYTICS FOUNDATION
+
+Prepare optional analytics abstraction for:
+
+* Page views
+* Product views
+* Add to cart
+* Wishlist add
+* Buy Now click
+* WhatsApp click
+* Enquiry submitted
+* Search used
+
+Do not hardcode analytics vendor.
+
+## DEPLOYMENT PREPARATION
+
+Prepare:
+
+Frontend:
+
+* Vercel-ready configuration
+  or
+* Nginx-ready build
+
+Backend:
+
+* Node production build
+* Dockerfile
+* Health checks
+* Process manager readiness
+* Environment validation
+
+Database:
+
+* Migration scripts
+* Seed script
+* Backup guidance
+* Indexes
+
+Create:
+
+* Dockerfile
+* docker-compose.yml
+* .dockerignore
+* .env.example
+* production README
+* deployment checklist
+
+## PRODUCTION LOGGING
+
+Implement:
+
+* Structured logs
+* Error logs
+* Request IDs
+* Admin activity logs
+* No sensitive data logging
+
+## FINAL CONTENT REVIEW
+
+Ensure:
+
+* No lorem ipsum
+* No duplicate placeholder content
+* No random images
+* No broken assets
+* No payment wording
+* No customer login wording
+* No checkout wording
+* Buy Now always leads to enquiry
+* WhatsApp number is configurable
+* Contact information is centralized
+
+## FINAL RESPONSIVE REVIEW
+
+Test:
+
+* 320px
+* 375px
+* 430px
+* 768px
+* 1024px
+* 1280px
+* 1440px
+* 1920px
+
+Check:
+
+* Header
+* Mega menu
+* Mobile drawer
+* Hero
+* Product cards
+* Product gallery
+* Filters
+* Cart
+* Wishlist
+* Forms
+* Admin tables
+* Modals
+* Footer
+
+## FINAL COMPLETION CHECKLIST
+
+1. Frontend builds successfully.
+2. Backend builds successfully.
+3. Prisma migrations work.
+4. Seed works.
+5. Admin login works.
+6. Product CRUD works.
+7. Enquiries work.
+8. WhatsApp messages work.
+9. Cart persists.
+10. Wishlist persists.
+11. Search works.
+12. Filters work.
+13. Mobile layouts work.
+14. SEO is configured.
+15. Security checks pass.
+16. Tests pass.
+17. No console warnings.
+18. No TypeScript errors.
+19. No broken routes.
+20. No payment or checkout flow exists.
+21. Customer login does not exist.
+22. Website looks premium and original.
+23. Deployment documentation exists.
+
+At the end, provide:
+
+* Final architecture summary
+* Complete feature summary
+* Environment setup
+* Database setup
+* Local run instructions
+* Production build instructions
+* Deployment checklist
+* Known limitations
+* Confirmation that the project is production-ready
