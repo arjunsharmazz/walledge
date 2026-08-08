@@ -5,3 +5,30 @@
 .productFileInput{padding:16px!important;background:#f7f5f0;border:1px dashed #b79865!important;cursor:pointer}.adminDrawer form label>small{font-size:9px;line-height:1.6;color:#888;text-transform:none;letter-spacing:0;margin-top:7px}.drawerActions button:disabled{opacity:.55;cursor:wait}
 @media(max-width:900px){.productAdminGrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.productAdmin{padding:20px 14px}.productAdmin>header{align-items:flex-start;gap:12px;flex-wrap:wrap}.productAdmin>header div{order:-1;flex-basis:100%}.productAdmin>header h1{font-size:36px}.productAdminGrid{grid-template-columns:1fr}}
+
+/* Phone-first administration experience */
+@media(max-width:650px){
+ .adminActive{background:#f3f0ea;color:#1d1d1b}
+ .adminShell{display:block;min-height:100dvh}
+ .adminShell>aside{width:min(86vw,330px);padding:20px 16px max(22px,env(safe-area-inset-bottom));box-shadow:24px 0 70px #0006;overflow-y:auto}
+ .adminLogo{padding:5px 8px 22px;font-size:30px}.adminLogo span{font-size:13px}.adminLogo button{width:44px;height:44px;margin-top:-7px}
+ .adminShell aside nav{gap:5px}.adminShell aside nav a{min-height:48px;padding:12px 14px;border-radius:8px;font-size:11px}.adminShell aside nav a.active{border-left:0;background:#b7986527}
+ .adminProfile{margin-top:28px}.logout{min-height:46px;align-items:center}
+ .adminMain>header{height:68px;padding:0 14px;gap:11px;border-bottom:1px solid #e5e0d7;background:#faf8f4}
+ .adminMain>header>div{min-width:0;flex:1}.adminMain>header h1{font-size:23px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.adminMain>header small{font-size:6px}
+ .adminMain>header>button{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#f0ece5;flex:0 0 auto}.adminMain>header>button:last-child{display:none}
+ .adminContent{padding:24px 14px 90px}
+ .welcome{display:grid;grid-template-columns:1fr auto;gap:14px;margin-bottom:22px}.welcome>div{grid-column:1/-1}.welcome h2{font-size:38px;margin:5px 0 9px}.welcome p{font-size:13px;line-height:1.6;margin:0;color:#77736d}.welcome>a{grid-column:1/-1;width:100%;min-height:48px;justify-content:center;font-size:9px;border-radius:999px}
+ .metrics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:-14px;padding:0 14px 8px;scrollbar-width:none}.metrics::-webkit-scrollbar{display:none}.metrics article{flex:0 0 150px;min-height:132px;padding:17px;border-radius:14px;scroll-snap-align:start;box-shadow:0 7px 24px #44351f0a}.metrics strong{font-size:38px}.metrics small{line-height:1.35}.metrics span{margin-top:auto}
+ .adminPanels{display:block;margin:12px 0}.adminPanels section{padding:17px;border-radius:14px;margin-bottom:12px}.panelTitle h3{font-size:23px}.panelTitle select{max-width:120px;font-size:9px}.fakeChart{height:150px;gap:7px;padding:16px 2px 10px;overflow:hidden}
+ .activity{padding:12px 2px}.activity p{font-size:11px;line-height:1.5}
+ .adminTable{border-radius:14px;margin-top:12px;box-shadow:0 7px 24px #44351f0a}.adminTable .panelTitle{padding:17px}.adminTable table{min-width:620px}.adminTable th,.adminTable td{padding:13px 11px}.adminTable td{font-size:10px}.adminTable:after{content:'Swipe to view more →';display:block;position:sticky;left:0;padding:9px 14px;color:#9a8a72;background:#faf8f4;font-size:8px;letter-spacing:.08em;text-transform:uppercase}
+ .resourceBar{display:grid;grid-template-columns:1fr auto;gap:10px;margin-bottom:17px}.resourceBar h2{font-size:34px;margin:0 0 4px}.resourceBar p{font-size:11px;margin:0}.resourceBar>button{width:46px;height:46px;padding:0;display:grid;place-items:center;border-radius:50%;font-size:0}.resourceBar>button svg{width:19px}
+ .tableFilters{position:relative;gap:8px}.tableFilters label{height:48px;border-radius:10px}.tableFilters>button{font-size:9px;border-radius:10px}.tableFilters select{display:none}
+ .adminEmpty{padding:55px 20px}
+ .adminDrawer{width:100%;padding:22px 16px calc(18px + env(safe-area-inset-bottom));box-shadow:none}.adminDrawer>button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#f1eee8}.adminDrawer h2{font-size:36px;margin:12px 0 25px}.adminDrawer form label{margin:16px 0;font-size:9px}.adminDrawer input,.adminDrawer select,.adminDrawer textarea{min-height:50px;border-radius:8px;font-size:16px}.adminDrawer textarea{min-height:120px}.drawerActions{gap:8px;padding:12px 0 0}.drawerActions button{min-height:50px;border-radius:999px}
+ .settingsForm{padding:17px;border-radius:14px;display:block}.settingsForm label{margin:0 0 17px}.settingsForm input,.settingsForm select{min-height:50px;font-size:16px;border-radius:8px}.settingsForm>button{width:100%;min-height:50px;border-radius:999px}
+ .productAdmin{padding:20px 14px 90px}.productAdmin>header{display:grid;grid-template-columns:1fr auto;gap:10px;margin-bottom:25px}.productAdmin>header div{grid-column:1/-1;order:-1}.productAdmin>header h1{font-size:40px;margin-top:2px}.productAdmin>header>a{min-height:44px;display:flex;align-items:center}.productAdmin>header>button{min-height:44px;border-radius:999px;padding:10px 15px}.productAdmin>section>p{font-size:12px;color:#77736d}
+ .productAdminGrid{display:grid;grid-template-columns:1fr;gap:14px}.productAdminGrid article{border:0;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px #4c392015}.productAdminGrid img{aspect-ratio:4/3}.productAdminGrid article div{padding:16px}.productAdminGrid h2{font-size:26px}.productAdminGrid button{min-height:42px;border-radius:999px;padding-inline:14px}
+ .adminError{border-radius:9px;font-size:11px}
+}
